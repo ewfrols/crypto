@@ -7,7 +7,7 @@
 ### 1. Клонирование репозитория
 ```bash
 git clone https://github.com/ewfrols/crypto.git
-cd CryptoCore
+cd crypto/CryptoCore
 ```
 
 ### 2. Настройка виртуального окружения
