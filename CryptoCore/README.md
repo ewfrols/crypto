@@ -6,7 +6,7 @@
 
 ### 1. Клонирование репозитория
 ```bash
-git clone https://github.com/megastormdoto/CryptoCore.git
+git clone https://github.com/ewfrols/crypto.git
 cd CryptoCore
 ```
 
